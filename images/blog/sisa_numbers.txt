@@ -1,0 +1,7 @@
+train size 1257, repeats 10
+S= 1: accuracy 0.970 (sd 0.006), points per shard 1257, relative deletion cost 1.000
+S= 2: accuracy 0.956 (sd 0.005), points per shard 628, relative deletion cost 0.614
+S= 4: accuracy 0.959 (sd 0.005), points per shard 314, relative deletion cost 0.439
+S= 8: accuracy 0.949 (sd 0.006), points per shard 157, relative deletion cost 0.330
+S=16: accuracy 0.943 (sd 0.007), points per shard 78, relative deletion cost 0.299
+S=32: accuracy 0.932 (sd 0.006), points per shard 39, relative deletion cost 0.285

@@ -1,0 +1,8 @@
+training-error interval: coverage 0.313 (q=0.215)
+calibration interval:    coverage 0.892 (q=1.305)
+constant band: overall 0.891, avg width 2.058
+scaled band:   overall 0.894, avg width 1.851
+coverage by bin const : [1.0, 1.0, 0.999, 0.981, 0.952, 0.91, 0.838, 0.8, 0.764, 0.672]
+coverage by bin scaled: [0.863, 0.935, 0.922, 0.904, 0.901, 0.897, 0.874, 0.891, 0.899, 0.854]
+n=100: mean 0.9023, sd 0.0290, Beta sd 0.0296, P(cov<0.88) 0.211
+n=1000: mean 0.9002, sd 0.0092, Beta sd 0.0095, P(cov<0.88) 0.025

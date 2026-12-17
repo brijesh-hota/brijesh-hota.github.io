@@ -1,0 +1,24 @@
+/* ==========================================================================
+    ZEN THEME - DARK VERSION
+    Deep moss background, soft off-white text and a pale sage accent.
+    ========================================================================== */
+$zen-dark-primary           : #8fbfa6;
+
+html[data-theme="dark"] {
+    --global-base-color                 : #{$zen-dark-primary};
+    --global-bg-color                   : #1b211f;
+    --global-footer-bg-color            : #171c1a;
+    --global-border-color               : #2f3834;
+    --global-dark-border-color          : #3b4641;
+    --global-code-background-color      : #222a27;
+    --global-code-text-color            : #dde2dc;
+    --global-fig-caption-color          : #a3aba5;
+    --global-link-color                 : #8fbfa6;
+    --global-link-color-hover           : #b8dbc8;
+    --global-link-color-visited         : #7aa891;
+    --global-masthead-link-color        : #d5dbd5;
+    --global-masthead-link-color-hover  : #8fbfa6;
+    --global-text-color                 : #e2e6e0;
+    --global-text-color-light           : #a3aba5;
+    --global-thead-color                : #252e2a;
+}

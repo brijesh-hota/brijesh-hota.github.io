@@ -1,0 +1,93 @@
+/* ==========================================================================
+   ZEN THEME REFINEMENTS
+   Typography, spacing and a few touches that keep the pages calm.
+   ========================================================================== */
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.page__content {
+  line-height: 1.75;
+
+  p, li { color: var(--global-text-color); }
+
+  h2 {
+    margin-top: 2.2em;
+    padding-bottom: 0.3em;
+    border-bottom: 1px solid var(--global-border-color);
+    font-weight: 600;
+  }
+
+  h3 { margin-top: 1.8em; font-weight: 600; }
+
+  img {
+    display: block;
+    margin: 1.5em auto;
+    border-radius: 8px;
+    background: #fff;          /* figures are drawn on white; keep them readable in dark mode */
+    padding: 6px;
+    box-shadow: 0 2px 10px rgba(40, 50, 45, 0.08);
+  }
+
+  table {
+    border-radius: 6px;
+    overflow: hidden;
+  }
+
+  blockquote {
+    border-left: 3px solid var(--global-base-color);
+    color: var(--global-text-color-light);
+    font-style: italic;
+  }
+}
+
+.page__title, .archive__item-title {
+  font-family: $header-font-family;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.archive__item-title a { text-decoration: none; }
+.archive__item-title a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+a { text-underline-offset: 2px; }
+
+.masthead {
+  background-color: var(--global-bg-color);
+  border-bottom: 1px solid var(--global-border-color);
+}
+
+.masthead__menu-item--lg a { font-family: $header-font-family; font-weight: 600; letter-spacing: -0.01em; }
+
+.author__avatar img {
+  border: 3px solid var(--global-border-color);
+  background: var(--global-footer-bg-color);
+}
+
+.author__name { font-family: $header-font-family; }
+
+/* Solarized token colours are tuned for a light background; lift the greys in dark mode. */
+html[data-theme="dark"] {
+  .highlight .err, .highlight .g, .highlight .l, .highlight .n, .highlight .p, .highlight .ge,
+  .highlight .go, .highlight .gp, .highlight .gs, .highlight .gt, .highlight .ld, .highlight .na,
+  .highlight .nl, .highlight .nn, .highlight .nx, .highlight .py, .highlight .w, .highlight .sd,
+  .highlight .sh { color: #c9d1cb; }
+
+  div.highlighter-rouge:before, figure.highlight:before { background-color: #2c3531; color: #a3aba5; }
+
+  .page__content img { box-shadow: none; }
+}
+
+/* Long display equations scroll inside their own box on narrow screens. */
+mjx-container[display="true"] {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 2px 0;
+}
+
+.page__content table { display: block; max-width: 100%; overflow-x: auto; }

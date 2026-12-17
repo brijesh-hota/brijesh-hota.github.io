@@ -1,0 +1,20 @@
+# Links in the header of the website, in order.
+
+main:
+  - title: "Research"
+    url: /research/
+
+  - title: "Blog"
+    url: /blog/
+
+  - title: "Talks"
+    url: /talks/
+
+  - title: "Teaching"
+    url: /teaching/
+
+  - title: "CV"
+    url: /cv/
+
+  - title: "Contact"
+    url: /contact/

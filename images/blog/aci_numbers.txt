@@ -1,0 +1,5 @@
+phi_hat = 0.507
+fixed calibration set    overall 0.754 | calm 0.911 | volatile 0.444 (first 100: 0.450) | after 0.906 | median width 3.49 | min alpha 0.100
+rolling window           overall 0.894 | calm 0.906 | volatile 0.858 (first 100: 0.590) | after 0.918 | median width 3.55 | min alpha 0.100
+ACI, γ = 0.005           overall 0.899 | calm 0.906 | volatile 0.892 (first 100: 0.730) | after 0.900 | median width 3.56 | min alpha 0.034
+ACI, γ = 0.05            overall 0.900 | calm 0.902 | volatile 0.897 (first 100: 0.870) | after 0.900 | median width 3.86 | min alpha -0.035
