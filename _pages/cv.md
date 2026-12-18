@@ -62,4 +62,4 @@ Skills
 
 Interests
 ======
-* Football, amateur poker, running and track
+* Football, amateur poker, guitar and tennis

@@ -17,4 +17,4 @@ Before Vestcor I worked on language models for security risk at NetraScale, and 
 
 I write about the statistics and machine learning I am learning on the [blog](/blog/).
 
-Outside work I play football, play poker as an amateur, and have recently taken up running, mostly on the track. If you want to talk about any of the above, research or otherwise, see the [contact page](/contact/).
+Outside work I play football and amateur poker, and I've recently started learning guitar and tennis. Tennis is much harder than it looks. If you want to talk about any of the above, research or otherwise, see the [contact page](/contact/).

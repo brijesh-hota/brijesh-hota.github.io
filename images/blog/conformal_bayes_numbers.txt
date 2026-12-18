@@ -1,0 +1,11 @@
+n = 50, d = 10, tau = 0.5, true beta ~ N(0, 1.5^2), t3 noise, 2000 replications, alpha = 0.1
+credible interval      coverage 0.754 (se 0.010)  median width 3.61
+conformal Bayes exact  coverage 0.905 (se 0.007)  median width 5.60
+conformal Bayes AOI, S = 200: coverage 0.904; disagrees with exact on covering the true y in 0.008 of replications
+    endpoints: share in k-hat bins < 0.5: 0.864, 0.5-0.7: 0.095, 0.7-1: 0.030, > 1: 0.011
+    mean |endpoint error| by k-hat bin < 0.5: 0.099, 0.5-0.7: 0.240, 0.7-1: 0.355, > 1: 0.509
+    k-hat > 0.7 at 0.041 of endpoints; mean endpoint error 0.113 (k-hat <= 0.7) vs 0.397 (k-hat > 0.7); share of endpoints off by more than 0.5: 0.019 vs 0.242
+conformal Bayes AOI, S = 2000: coverage 0.905; disagrees with exact on covering the true y in 0.003 of replications
+    endpoints: share in k-hat bins < 0.5: 0.957, 0.5-0.7: 0.029, 0.7-1: 0.012, > 1: 0.003
+    mean |endpoint error| by k-hat bin < 0.5: 0.040, 0.5-0.7: 0.178, 0.7-1: 0.281, > 1: 0.409
+    k-hat > 0.7 at 0.015 of endpoints; mean endpoint error 0.044 (k-hat <= 0.7) vs 0.305 (k-hat > 0.7); share of endpoints off by more than 0.5: 0.001 vs 0.136
