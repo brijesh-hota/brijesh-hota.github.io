@@ -91,3 +91,26 @@ mjx-container[display="true"] {
 }
 
 .page__content table { display: block; max-width: 100%; overflow-x: auto; }
+
+/* Tags shown under each post in the blog list. */
+.archive__item-tags { margin: 0.2em 0 0.4em; }
+.post-tag {
+  display: inline-block;
+  margin: 0 0.4em 0.3em 0;
+  padding: 0.05em 0.6em;
+  font-size: 0.72em;
+  border: 1px solid var(--global-border-color);
+  border-radius: 999px;
+  color: var(--global-text-color-light);
+  text-decoration: none;
+}
+.post-tag:hover { color: var(--global-link-color); border-color: var(--global-link-color); }
+
+/* News list on the home page. */
+.news-list { list-style: none; margin-left: 0; padding-left: 0; }
+.news-list li { margin-bottom: 0.4em; }
+.news-date { display: inline-block; min-width: 6.5em; font-weight: 600; color: var(--global-text-color-light); }
+
+/* Visitor counter in the footer. */
+.visitor-count { margin-top: 0.5em; }
+.visitor-count img { vertical-align: middle; height: 18px; }

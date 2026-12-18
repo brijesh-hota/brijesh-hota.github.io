@@ -13,8 +13,14 @@ In January 2027 I start the Master of Science in Computer Science at Georgia Tec
 
 My research is on uncertainty quantification for time series. At the moment I am working on prediction intervals for persistent series, such as interest rates and valuation ratios, where the usual assumptions behind conformal prediction break down. I am also interested in statistical learning theory and in machine learning for macroeconomic and financial forecasting.
 
+## News
+
+<ul class="news-list">
+{% for item in site.data.news %}<li><span class="news-date">{{ item.date }}</span> {{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+{% endfor %}</ul>
+
 Before Vestcor I worked on language models for security risk at NetraScale, and on machine-learning infrastructure at Arctic Wolf and Gracenote.
 
 I write about the statistics and machine learning I am learning on the [blog](/blog/).
 
-Outside work I play football and amateur poker, and I've recently started learning guitar and tennis. Tennis is much harder than it looks. If you want to talk about any of the above, research or otherwise, see the [contact page](/contact/).
+Outside work I play football and amateur poker. If you want to talk about any of the above, research or otherwise, see the [contact page](/contact/).

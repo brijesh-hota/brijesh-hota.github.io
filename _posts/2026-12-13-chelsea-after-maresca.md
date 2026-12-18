@@ -10,7 +10,7 @@ tags:
 
 Yesterday Chelsea drew 3–3 at the Etihad, and I still haven't decided how I feel about it.
 
-Manchester City's manager is now Enzo Maresca. Their midfield now has Enzo Fernández, who went there on deadline day in September for £125 million. Cucurella is at Real Madrid. Watching both Enzos get booed by our away end, I kept thinking about the last time this club lost a manager and two players who mattered in the space of a year: Thomas Tuchel, Mason Mount and Timo Werner. People call both periods "Chelsea chaos". I don't think they're the same kind of chaos at all.
+Manchester City's manager is now Enzo Maresca. Their midfield now has Enzo Fernández, who went there on deadline day in September for £125 million. Cucurella is at Real Madrid. Watching both Enzos get booed by our away end, I kept thinking about the last time this club lost a manager and two players who mattered in the space of a year: Thomas Tuchel, Mason Mount and Timo Werner. On the surface the two look the same. I don't think they are.
 
 ## When Tuchel, Mount and Werner left
 
@@ -38,10 +38,10 @@ Cole Palmer is still Cole Palmer, and Morgan Rogers scored yesterday too. Pedro 
 
 Estêvão needs more minutes. Xabi, please. He isn't physical enough yet and he loses some of the duels he gets into, but he's the one player in this squad who can do something out of nothing. The late winner against Palace was exactly that. He got 14 minutes yesterday. With the way that game was going, he should have had more.
 
-Then there's Levi Colwill. I don't want to be harsh, because the ACL injury cost him almost a full season. But he isn't the same player since he came back. He used to be the calmest defender we had on the ball, and so far this season he looks half a second behind. Yesterday's own goal was unlucky, but it wasn't a one-off.
+Then there's Levi Colwill. I don't want to be harsh, because the ACL injury cost him almost a full season. But he isn't the same player since he came back. He used to be the calmest defender we had on the ball, and so far this season he looks half a second behind. Yesterday's own goal was unlucky, but I don't want him to turn into a Fofana-lite.
 
 We're seventh, on 23 points from 15 games. Alonso has had some brilliant days, like 5–1 against Bournemouth, and some awful ones: Tottenham, Sunderland, Brentford. That's about what you'd expect from a new manager working with a squad built for someone else.
 
-So, compared with 2022–23, I'm more frustrated and less worried. That season had no idea. This team clearly has one, and it just isn't there yet. My guess is that this break-up costs us one season, not three.
+So, compared with 2022–23, I'm more frustrated and less worried. This team clearly has an idea, it just isn't there yet. My guess is that this break-up costs us one season, not three.
 
-Scoring three at the Etihad and still not winning was a fair summary. The talent is there. The control isn't, yet.
+Scoring three at the Etihad and still not winning was a fair summary. The talent is there, the control isn't yet.
